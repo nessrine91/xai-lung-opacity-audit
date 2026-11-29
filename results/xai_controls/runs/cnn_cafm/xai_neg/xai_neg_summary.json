@@ -1,0 +1,75 @@
+{
+  "n_negatives": 3101,
+  "n_fp": 497,
+  "n_tn": 2604,
+  "by_group": {
+    "FP": {
+      "n": 200,
+      "M_cnn_energy_out_lung": 0.4510886006429791,
+      "M_cnn_energy_border": 0.1240330397337675,
+      "M_ig_energy_out_lung": 0.34662939608097076,
+      "M_ig_energy_border": 0.12366844279691577,
+      "Fused_raw_energy_out_lung": 0.3865554219484329,
+      "Fused_raw_energy_border": 0.10603700006846338,
+      "p_opacity": 0.5311813494563102,
+      "lung_frac": 0.331200008392334
+    },
+    "TN": {
+      "n": 200,
+      "M_cnn_energy_out_lung": 0.5945086681097745,
+      "M_cnn_energy_border": 0.23201888509094715,
+      "M_ig_energy_out_lung": 0.3986901793628931,
+      "M_ig_energy_border": 0.15528946405276656,
+      "Fused_raw_energy_out_lung": 0.5481521477550269,
+      "Fused_raw_energy_border": 0.2170645609125495,
+      "p_opacity": 0.16859625224024058,
+      "lung_frac": 0.37546768188476565
+    }
+  },
+  "by_group_view": {
+    "FP_AP": {
+      "n": 153,
+      "M_cnn_energy_out_lung": 0.4307277530334354,
+      "M_cnn_energy_border": 0.10840680470897092,
+      "M_ig_energy_out_lung": 0.3599853842866187,
+      "M_ig_energy_border": 0.13104225098599795,
+      "Fused_raw_energy_out_lung": 0.36531291697539536,
+      "Fused_raw_energy_border": 0.09196358067561793,
+      "p_opacity": 0.5359135790198457,
+      "lung_frac": 0.323661754333895
+    },
+    "FP_PA": {
+      "n": 47,
+      "M_cnn_energy_out_lung": 0.5173696577548981,
+      "M_cnn_energy_border": 0.17490142183576493,
+      "M_ig_energy_out_lung": 0.3031513919221594,
+      "M_ig_energy_border": 0.09966434379841418,
+      "Fused_raw_energy_out_lung": 0.4557065551585339,
+      "Fused_raw_energy_border": 0.15185047170900284,
+      "p_opacity": 0.5157764319409716,
+      "lung_frac": 0.35573943117831613
+    },
+    "TN_AP": {
+      "n": 44,
+      "M_cnn_energy_out_lung": 0.6310106068849564,
+      "M_cnn_energy_border": 0.2850294258784164,
+      "M_ig_energy_out_lung": 0.36712004007263616,
+      "M_ig_energy_border": 0.13712796839800748,
+      "Fused_raw_energy_out_lung": 0.580824961039153,
+      "Fused_raw_energy_border": 0.2650920112024654,
+      "p_opacity": 0.21660354733467102,
+      "lung_frac": 0.3676639036698775
+    },
+    "TN_PA": {
+      "n": 156,
+      "M_cnn_energy_out_lung": 0.5842132494808772,
+      "M_cnn_energy_border": 0.21706719409960967,
+      "M_ig_energy_out_lung": 0.4075945776242476,
+      "M_ig_energy_border": 0.16041193718616015,
+      "Fused_raw_energy_out_lung": 0.5389367388800169,
+      "Fused_raw_energy_border": 0.2035183569846245,
+      "p_opacity": 0.15505573311104223,
+      "lung_frac": 0.3776687475351187
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "size": 512,
+  "n_patients": 26684,
+  "n_boxes": 9555,
+  "classes": {
+    "No Lung Opacity / Not Normal": 11821,
+    "Normal": 8851,
+    "Lung Opacity": 6012
+  },
+  "boxes_per_positive": {
+    "1": 2614,
+    "2": 3266,
+    "3": 119,
+    "4": 13
+  },
+  "view": {
+    "PA": 14511,
+    "AP": 12173
+  },
+  "sex": {
+    "M": 15166,
+    "F": 11518
+  },
+  "age": {
+    "count": 26679.0,
+    "mean": 47.0,
+    "std": 16.8,
+    "min": 1.0,
+    "25%": 34.0,
+    "50%": 49.0,
+    "75%": 59.0,
+    "max": 92.0
+  },
+  "age_bins": {
+    "<20": 1659,
+    "20-39": 6865,
+    "40-59": 11612,
+    "60-79": 6251,
+    ">=80": 297
+  },
+  "splits": {
+    "Lung Opacity": {
+      "test": 902,
+      "train": 4208,
+      "val": 902
+    },
+    "No Lung Opacity / Not Normal": {
+      "test": 1773,
+      "train": 8274,
+      "val": 1774
+    },
+    "Normal": {
+      "test": 1328,
+      "train": 6196,
+      "val": 1327
+    }
+  },
+  "positives_by_view": {
+    "AP": 0.3831,
+    "PA": 0.0929
+  }
+}

@@ -1,0 +1,55 @@
+50 tests ; correction de Holm sur l'ensemble
+
+ablation métrique                       n    CAFM  ablat.   p brut   p Holm
+concat   M_ig_pointing_game           200   0.710   0.720   0.8957   1.0000
+concat   M_ig_energy_in_box           200   0.322   0.345   0.0000   0.0000 *
+concat   M_ig_energy_out_lung         200   0.365   0.334   0.0000   0.0000 *
+concat   M_ig_deletion                100   0.366   0.323   0.0000   0.0000 *
+concat   M_ig_insertion               100   0.511   0.530   0.0000   0.0000 *
+concat   Fused_CAM_pointing_game      200   0.780   0.750   0.4709   1.0000
+concat   Fused_CAM_energy_in_box      200   0.495   0.488   0.6049   1.0000
+concat   Fused_CAM_deletion           100   0.367   0.356   0.1252   1.0000
+concat   Fused_CAM_insertion          100   0.467   0.507   0.0000   0.0000 *
+concat   Fused_raw_energy_out_lung    200   0.426   0.429   0.2560   1.0000
+cnn      M_ig_pointing_game           200   0.710   0.750   0.3020   1.0000
+cnn      M_ig_energy_in_box           200   0.322   0.332   0.0053   0.0901
+cnn      M_ig_energy_out_lung         200   0.365   0.357   0.0674   0.8761
+cnn      M_ig_deletion                100   0.366   0.350   0.0000   0.0000 *
+cnn      M_ig_insertion               100   0.511   0.527   0.0000   0.0001 *
+cnn      Fused_CAM_pointing_game      200   0.780   0.690   0.0222   0.3559
+cnn      Fused_CAM_energy_in_box      200   0.495   0.444   0.0001   0.0022 *
+cnn      Fused_CAM_deletion           100   0.367   0.386   0.0001   0.0022 *
+cnn      Fused_CAM_insertion          100   0.467   0.498   0.0000   0.0000 *
+cnn      Fused_raw_energy_out_lung    200   0.426   0.401   0.1562   1.0000
+swin     M_ig_pointing_game           200   0.710   0.695   0.7914   1.0000
+swin     M_ig_energy_in_box           200   0.322   0.436   0.0000   0.0000 *
+swin     M_ig_energy_out_lung         200   0.365   0.225   0.0000   0.0000 *
+swin     M_ig_deletion                100   0.366   0.345   0.0000   0.0000 *
+swin     M_ig_insertion               100   0.511   0.536   0.0000   0.0002 *
+swin     Fused_CAM_pointing_game      200   0.780   0.770   0.8899   1.0000
+swin     Fused_CAM_energy_in_box      200   0.495   0.655   0.0000   0.0000 *
+swin     Fused_CAM_deletion           100   0.367   0.345   0.0034   0.0687
+swin     Fused_CAM_insertion          100   0.467   0.527   0.0000   0.0000 *
+swin     Fused_raw_energy_out_lung    200   0.426   0.138   0.0000   0.0000 *
+nocoh    M_ig_pointing_game           200   0.710   0.745   0.4270   1.0000
+nocoh    M_ig_energy_in_box           200   0.322   0.338   0.0000   0.0000 *
+nocoh    M_ig_energy_out_lung         200   0.365   0.347   0.0000   0.0000 *
+nocoh    M_ig_deletion                100   0.366   0.316   0.0000   0.0000 *
+nocoh    M_ig_insertion               100   0.511   0.527   0.0000   0.0000 *
+nocoh    Fused_CAM_pointing_game      200   0.780   0.875   0.0013   0.0277 *
+nocoh    Fused_CAM_energy_in_box      200   0.495   0.582   0.0000   0.0000 *
+nocoh    Fused_CAM_deletion           100   0.367   0.308   0.0000   0.0000 *
+nocoh    Fused_CAM_insertion          100   0.467   0.511   0.0000   0.0000 *
+nocoh    Fused_raw_energy_out_lung    200   0.426   0.430   0.3284   1.0000
+nodet    M_ig_pointing_game           200   0.710   0.745   0.4270   1.0000
+nodet    M_ig_energy_in_box           200   0.322   0.310   0.0042   0.0751
+nodet    M_ig_energy_out_lung         200   0.365   0.405   0.0000   0.0000 *
+nodet    M_ig_deletion                100   0.366   0.396   0.0000   0.0000 *
+nodet    M_ig_insertion               100   0.511   0.528   0.0000   0.0005 *
+nodet    Fused_CAM_pointing_game      200   0.780   0.850   0.0336   0.4697
+nodet    Fused_CAM_energy_in_box      200   0.495   0.554   0.0034   0.0687
+nodet    Fused_CAM_deletion           100   0.367   0.346   0.0259   0.3882
+nodet    Fused_CAM_insertion          100   0.467   0.506   0.0000   0.0000 *
+nodet    Fused_raw_energy_out_lung    200   0.426   0.307   0.0000   0.0000 *
+
+* : significatif après correction de Holm (seuil 0,05). Deletion : plus bas = mieux.

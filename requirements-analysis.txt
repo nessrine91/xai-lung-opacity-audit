@@ -1,0 +1,8 @@
+# Analysis scripts (analysis/*.py), CPU only, Python >= 3.10
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+matplotlib
+pillow

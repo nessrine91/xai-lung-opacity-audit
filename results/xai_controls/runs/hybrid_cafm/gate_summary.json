@@ -1,0 +1,113 @@
+{
+  "inference_control": {
+    "learned": {
+      "auc_opacity": 0.8946902901646061,
+      "auc_macro": 0.8929859667237965,
+      "accuracy": 0.7092180864351736
+    },
+    "alpha_fixed_0.5": {
+      "auc_opacity": 0.8947392694295738,
+      "auc_macro": 0.8932753071686209,
+      "accuracy": 0.7102173369972521
+    },
+    "alpha_fixed_1.0": {
+      "auc_opacity": 0.8856713126657518,
+      "auc_macro": 0.8757222876129207,
+      "accuracy": 0.6752435673245066
+    },
+    "alpha_fixed_0.0": {
+      "auc_opacity": 0.8739037761225726,
+      "auc_macro": 0.8792565014192476,
+      "accuracy": 0.723707219585311
+    }
+  },
+  "gate": {
+    "stride_8": {
+      "n_images": 4003,
+      "n_channels": 256,
+      "mean": 0.5041724443435669,
+      "sd_of_image_means": 0.0011220865417271852,
+      "channel_mean_min": 0.454493910074234,
+      "channel_mean_max": 0.5486612319946289,
+      "channel_mean_sd": 0.021677471697330475,
+      "frac_channels_mean_below_0_3": 0.0,
+      "frac_channels_mean_above_0_7": 0.0,
+      "mean_within_image_sd_across_channels": 0.024042947217822075,
+      "mean_across_image_sd_per_channel": 0.01079464703798294,
+      "max_across_image_sd_per_channel": 0.021842217072844505,
+      "class_means": {
+        "Normal": 0.5039328336715698,
+        "No Lung Opacity / Not Normal": 0.5041958093643188,
+        "Lung Opacity": 0.5044794082641602
+      },
+      "max_abs_channel_diff_opacity_vs_normal": 0.014939844608306885,
+      "percentiles_1_5_25_50_75_95_99": [
+        0.4519,
+        0.4656,
+        0.4858,
+        0.5049,
+        0.5225,
+        0.542,
+        0.5562
+      ]
+    },
+    "stride_16": {
+      "n_images": 4003,
+      "n_channels": 256,
+      "mean": 0.5074719786643982,
+      "sd_of_image_means": 0.003536693984642625,
+      "channel_mean_min": 0.4311564862728119,
+      "channel_mean_max": 0.577552318572998,
+      "channel_mean_sd": 0.02417623996734619,
+      "frac_channels_mean_below_0_3": 0.0,
+      "frac_channels_mean_above_0_7": 0.0,
+      "mean_within_image_sd_across_channels": 0.027492446824908257,
+      "mean_across_image_sd_per_channel": 0.014124628156423569,
+      "max_across_image_sd_per_channel": 0.040343377739191055,
+      "class_means": {
+        "Normal": 0.5048580765724182,
+        "No Lung Opacity / Not Normal": 0.5081590414047241,
+        "Lung Opacity": 0.5099704265594482
+      },
+      "max_abs_channel_diff_opacity_vs_normal": 0.06838971376419067,
+      "percentiles_1_5_25_50_75_95_99": [
+        0.4417,
+        0.4634,
+        0.4885,
+        0.5068,
+        0.5254,
+        0.5537,
+        0.582
+      ]
+    },
+    "stride_32": {
+      "n_images": 4003,
+      "n_channels": 256,
+      "mean": 0.5147514939308167,
+      "sd_of_image_means": 0.005781985353678465,
+      "channel_mean_min": 0.4199431538581848,
+      "channel_mean_max": 0.6143031716346741,
+      "channel_mean_sd": 0.0344482846558094,
+      "frac_channels_mean_below_0_3": 0.0,
+      "frac_channels_mean_above_0_7": 0.0,
+      "mean_within_image_sd_across_channels": 0.04807123914361,
+      "mean_across_image_sd_per_channel": 0.03461553901433945,
+      "max_across_image_sd_per_channel": 0.07732108235359192,
+      "class_means": {
+        "Normal": 0.5124219655990601,
+        "No Lung Opacity / Not Normal": 0.5138775706291199,
+        "Lung Opacity": 0.5198989510536194
+      },
+      "max_abs_channel_diff_opacity_vs_normal": 0.14175266027450562,
+      "percentiles_1_5_25_50_75_95_99": [
+        0.3936,
+        0.4353,
+        0.4832,
+        0.5127,
+        0.5444,
+        0.6011,
+        0.6499
+      ]
+    }
+  }
+}

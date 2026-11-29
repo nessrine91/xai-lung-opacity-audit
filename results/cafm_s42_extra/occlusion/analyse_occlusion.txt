@@ -1,0 +1,32 @@
+Test d'occlusion - modèle hybrid_cafm - n = 4003 images de test, bootstrap apparié B = 1000
+
+== tout (n = 4003, positifs = 902)
+  original         AUC 0.895 [0.883-0.905]
+  poumons_caches   AUC 0.554 [0.532-0.574]   diff vs original -0.341 [-0.365;-0.319] p_boot=0.000
+  contexte_cache   AUC 0.881 [0.868-0.893]   diff vs original -0.014 [-0.019;-0.009] p_boot=0.000
+  cadre_cache      AUC 0.894 [0.882-0.904]   diff vs original -0.001 [-0.003;+0.000] p_boot=0.166
+  (référence) vue AP seule comme prédicteur : AUC 0.703
+
+== AP (n = 1879, positifs = 707)
+  original         AUC 0.838 [0.820-0.856]
+  poumons_caches   AUC 0.605 [0.581-0.630]   diff vs original -0.233 [-0.262;-0.204] p_boot=0.000
+  contexte_cache   AUC 0.828 [0.809-0.846]   diff vs original -0.011 [-0.019;-0.003] p_boot=0.008
+  cadre_cache      AUC 0.838 [0.819-0.856]   diff vs original -0.000 [-0.003;+0.002] p_boot=0.648
+
+== PA (n = 2124, positifs = 195)
+  original         AUC 0.888 [0.856-0.915]
+  poumons_caches   AUC 0.484 [0.440-0.526]   diff vs original -0.404 [-0.455;-0.353] p_boot=0.000
+  contexte_cache   AUC 0.867 [0.832-0.899]   diff vs original -0.021 [-0.036;-0.008] p_boot=0.000
+  cadre_cache      AUC 0.885 [0.852-0.913]   diff vs original -0.003 [-0.008;+0.001] p_boot=0.188
+
+== Écart de probabilité moyenne d'opacité AP - PA (tous patients)
+  original         +0.208 [+0.198;+0.219]
+  poumons_caches   -0.002 [-0.004;+0.001]
+  contexte_cache   +0.153 [+0.143;+0.163]
+  cadre_cache      +0.203 [+0.192;+0.213]
+
+== Même écart AP - PA restreint aux images SANS opacité (y = 0)
+  original         +0.152 [+0.140;+0.163]
+  poumons_caches   -0.008 [-0.011;-0.004]
+  contexte_cache   +0.095 [+0.086;+0.105]
+  cadre_cache      +0.144 [+0.132;+0.156]
