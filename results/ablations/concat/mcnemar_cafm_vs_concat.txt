@@ -1,0 +1,6 @@
+﻿patients communs : 200
+Fused_CAM_pointing_game    A=0.780 B=0.750  A seul= 27 B seul= 21  p=0.4709
+Fused_raw_pointing_game    A=0.735 B=0.740  A seul= 27 B seul= 28  p=1.0000
+M_trf_pointing_game        A=0.765 B=0.695  A seul= 41 B seul= 27  p=0.1143
+M_cnn_pointing_game        A=0.435 B=0.505  A seul= 29 B seul= 43  p=0.1249
+M_ig_pointing_game         A=0.710 B=0.720  A seul= 28 B seul= 30  p=0.8957

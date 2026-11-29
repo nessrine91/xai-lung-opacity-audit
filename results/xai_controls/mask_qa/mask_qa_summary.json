@@ -1,0 +1,16 @@
+{
+  "AP": {
+    "n": 1879,
+    "lung_frac_raw_median": 0.2836723327636719,
+    "lung_frac_raw_p5": 0.1797252655029297,
+    "frac_missing_side": 0.0021287919105907396,
+    "frac_more_than_2_components": 0.08887706226716338
+  },
+  "PA": {
+    "n": 2124,
+    "lung_frac_raw_median": 0.31508445739746094,
+    "lung_frac_raw_p5": 0.2097013473510742,
+    "frac_missing_side": 0.0,
+    "frac_more_than_2_components": 0.03672316384180791
+  }
+}

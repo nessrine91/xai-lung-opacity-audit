@@ -1,0 +1,6 @@
+{
+  "mode": "cnn",
+  "fusion": "cafm",
+  "size": 512,
+  "no_det": false
+}
