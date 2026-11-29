@@ -1,4 +1,4 @@
-# Model code (src/xai_hybridnet.py). Versions recorded on the Kaggle GPU image for the seed-1 and seed-2 runs.
+# Model code (src/xai_hybridnet.py). versions recorded on the Kaggle GPU image for the seed-1 and seed-2 runs.
 torch==2.11.0
 torchvision==0.26.0
 timm==1.0.31
