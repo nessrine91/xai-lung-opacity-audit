@@ -25,7 +25,7 @@ Some code comments and console messages are in French. Function names, options a
 
 | Configuration | `train` options | Run name (seed 42) | Seeds |
 |---|---|---|---|
-| CAFM (proposed) | `--mode hybrid --fusion cafm` | `hybrid_cafm` | 42, 1, 2 |
+| CAFM (reference configuration) | `--mode hybrid --fusion cafm` | `hybrid_cafm` | 42, 1, 2 |
 | Concatenation fusion | `--mode hybrid --fusion concat` | `hybrid_concat` | 42 |
 | CNN-only | `--mode cnn` | `cnn_cafm` | 42, 1, 2 |
 | Swin-only | `--mode swin` | `swin_cafm` | 42, 1, 2 |
@@ -85,6 +85,9 @@ python analysis/meanfill_and_xai902.py              # mean-fill occlusion, 902-p
 python analysis/xai_controls.py                     # gate, mask QC, negatives, reference maps, VinDr-CXR
 python analysis/occlusion_fill.py                   # fixed vs mean vs blur occlusion, mask radius 15 px
 python analysis/hierarchical_bootstrap.py           # patient x seed intervals, Holm correction (needs controls.json)
+python analysis/reviewer_analyses.py               # mask-quality flags, view-stratified confusion, training dynamics,
+                                                   # VinDr-CXR subgroups, seed ranking, TOST margins (needs tost_auc.json)
+python analysis/lung_mask_montgomery.py <MontgomerySet>  # PSPNet lung mask vs manual masks (needs torch, torchxrayvision)
 python analysis/figures_main.py                     # Figs 1, 3, 4, 5, 6 and 10
 python analysis/figures_architectures_occlusion.py  # Figs 2, 7 and 11
 python analysis/figure_xai_methods.py               # Fig. 8 (explanation methods, 902 positives)
@@ -97,6 +100,10 @@ and the Brier score. Bootstrap procedures use fixed random seeds.
 
 Figures that show radiographs (`F_cases`, `F_artefact_markers`) need the image outputs of the Kaggle runs, which contain RSNA
 images and are not redistributed. The scripts skip these figures when the images are absent.
+
+The lung-mask validation uses the public Montgomery County dataset (138 radiographs with manual lung masks; Jaeger et al.,
+Quant. Imaging Med. Surg. 2014), available at https://openi.nlm.nih.gov/imgs/collections/NLM-MontgomeryCXRSet.zip. The released
+VinDr-CXR prediction files do not contain image dimensions, so the image-size subgroup of `reviewer_analyses.py` is skipped.
 
 ## Contents of `results/`
 
