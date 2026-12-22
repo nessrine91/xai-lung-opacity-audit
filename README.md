@@ -117,7 +117,7 @@ Files with a `.txt` extension in the seed-42 folders contain CSV or JSON.
 
 The seed-1 and seed-2 runs recorded these versions (`results/seeds/*/versions.txt`): torch 2.11.0 (CUDA 13.0), torchvision 0.26.0,
 timm 1.0.31, albumentations 2.0.8, torchmetrics 1.9.0, torchxrayvision 1.5.7, numpy 2.1.3, scikit-learn 1.6.1 (Kaggle GPU image,
-T4 or P100). cuDNN was not set to deterministic mode, so retraining gives close but not bit-identical results.
+T4). cuDNN was not set to deterministic mode, so retraining gives close but not bit-identical results.
 
 ## Licence and citation
 
